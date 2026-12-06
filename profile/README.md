@@ -11,7 +11,7 @@ Independent web design & development studio building fast, mobile-first custom w
 
 ### Open-Source Tools
 
-- **[`accessibility-widget`](https://github.com/leowebstudio/accessibility-widget)** — Lightweight (`~13.5 KB` gzipped), zero-dependency Web Component adding optional visitor display & reading controls for Vanilla HTML, Astro, React, and Next.js.
+- **[`accessibility-widget`](https://github.com/leowebstudio/accessibility-widget)** — Lightweight (`~13.5 KB` gzipped), zero-dependency Web Component adding optional visitor display & reading controls for Vanilla HTML, Astro, React, and Next.js. ([Interactive Demo & Docs](https://leowebstudio.com/tools/accessibility-widget))
 
 ---
 
